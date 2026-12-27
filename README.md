@@ -110,13 +110,13 @@ All exams: $200 USD, multiple choice, proctored online. Databricks does not publ
 
 | Exam                                                                                                                         | Level        | Questions | Time    |
 | ---------------------------------------------------------------------------------------------------------------------------- | ------------ | --------- | ------- |
-| [Data Engineer Associate](https://www.databricks.com/learn/training/certification/data-engineer-associate)                   | Associate    | 45        | 90 min  |
-| [Data Engineer Professional](https://www.databricks.com/learn/training/certification/data-engineer-professional)             | Professional | 59        | 120 min |
-| [Machine Learning Associate](https://www.databricks.com/learn/training/certification/machine-learning-associate)             | Associate    | 48        | 90 min  |
-| [Machine Learning Professional](https://www.databricks.com/learn/training/certification/machine-learning-professional)       | Professional | 59        | 120 min |
-| [Generative AI Engineer Associate](https://www.databricks.com/learn/training/certification/genai-engineer-associate)         | Associate    | 45        | 90 min  |
-| [Data Analyst Associate](https://www.databricks.com/learn/training/certification/data-analyst-associate)                     | Associate    | 45        | 90 min  |
-| [Apache Spark Developer Associate](https://www.databricks.com/learn/training/certification/apache-spark-developer-associate) | Associate    | 45        | 90 min  |
+| [Data Engineer Associate](https://www.databricks.com/learn/certification/data-engineer-associate)                   | Associate    | 45        | 90 min  |
+| [Data Engineer Professional](https://www.databricks.com/learn/certification/data-engineer-professional)             | Professional | 59        | 120 min |
+| [Machine Learning Associate](https://www.databricks.com/learn/certification/machine-learning-associate)             | Associate    | 48        | 90 min  |
+| [Machine Learning Professional](https://www.databricks.com/learn/certification/machine-learning-professional)       | Professional | 59        | 120 min |
+| [Generative AI Engineer Associate](https://www.databricks.com/learn/certification/genai-engineer-associate)         | Associate    | 45        | 90 min  |
+| [Data Analyst Associate](https://www.databricks.com/learn/certification/data-analyst-associate)                     | Associate    | 45        | 90 min  |
+| [Apache Spark Developer Associate](https://www.databricks.com/learn/certification/apache-spark-developer-associate) | Associate    | 45        | 90 min  |
 
 Free accreditations (for customers/partners): Databricks Fundamentals, Generative AI Fundamentals, AI Agent Fundamentals, Platform Administrator, Cloud Platform Architect.
 
